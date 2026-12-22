@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI To-Do</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_my_tasks">My Tasks</string>
+    <string name="nav_completed">Completed</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_add_task">Add new task</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_toggle_task">Toggle task completion</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_empty_illustration">Empty checklist illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="error_title_required">Please enter a task title.</string>
+    <string name="error_title_too_long">Title must be 120 characters or fewer.</string>
+</resources>
