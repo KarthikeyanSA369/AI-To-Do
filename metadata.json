@@ -1,0 +1,6 @@
+{
+  "name": "AI To-Do",
+  "description": "A clean, minimal offline To-Do List app built with Kotlin, Jetpack Compose, and Room Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
