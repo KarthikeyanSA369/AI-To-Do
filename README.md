@@ -2,16 +2,16 @@
 
 ### An Intelligent & Minimal Task Management Application
 
-\<p align="center">
-&#x20; \<b>Organize Your Tasks. Simplify Your Day. Stay Productive.\</b>
-\</p>
+<p align="center">
+&#x20; <b>Organize Your Tasks. Simplify Your Day. Stay Productive.</b>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge\&logo=jetpackcompose\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/AI-Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/AI-Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
-\</p>
+</p>
 
 ---
 
